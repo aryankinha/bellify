@@ -1,0 +1,36 @@
+node_modules
+npm-debug.log*
+
+# Environment (injected at runtime, never baked in)
+.env
+.env.*
+
+# Audio storage (mounted as volume)
+storage/audio/*
+
+# Dev / docs
+.git
+.gitignore
+.vscode
+.idea
+*.md
+API.md
+DEPLOYMENT.md
+QUICKSTART.md
+README.md
+TEST_RESULTS.md
+LICENSE
+
+# Scripts not needed in image
+scripts
+
+# Misc
+.DS_Store
+Thumbs.db
+coverage
+.nyc_output
+*.swp
+*.swo
+ecosystem.config.json
+Dockerfile
+docker-compose.yml
